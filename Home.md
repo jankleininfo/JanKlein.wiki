@@ -24,4 +24,4 @@
 ## Software
 ### [NPM](https://www.npmjs.com/~janklein) | [RepoRanker](https://reporanker.com/repos/jankleininfo/JanKlein) | [Gitea](https://gitea.com/AICS)
 ## Others
-### [OpenUniversity](https://www.open.edu/openlearn/profiles/zq192779/achievements)
+### [WikiData](https://www.wikidata.org/wiki/User:JanXKlein) | [OpenUniversity](https://www.open.edu/openlearn/profiles/zq192779/achievements)
